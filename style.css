@@ -1,0 +1,195 @@
+/* Custom Blue, Red, & White Theme Design System */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body { 
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; 
+    background-color: #f8fafc;
+    color: #1e293b;
+    -webkit-font-smoothing: antialiased;
+}
+
+.hidden-section { 
+    display: none !important; 
+}
+
+/* Authentication Screen Wrapper */
+.login-container {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+    background: linear-gradient(135deg, #1e3a8a 0%, #0f172a 100%);
+}
+
+.login-card {
+    background-color: #ffffff;
+    border-top: 5px solid #dc2626;
+    border-radius: 1rem;
+    padding: 2rem;
+    max-width: 26rem;
+    width: 100%;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.4);
+}
+
+.brand-header {
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+.brand-badge {
+    background-color: #eff6ff;
+    color: #1e3a8a;
+    width: 4rem;
+    height: 4rem;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 0.75rem auto;
+    font-size: 1.5rem;
+    font-weight: 800;
+    border: 2px solid #1e3a8a;
+}
+
+.brand-header h1 { font-size: 1.5rem; font-weight: 700; color: #0f172a; }
+.brand-header p { font-size: 0.875rem; color: #64748b; margin-top: 0.25rem; }
+
+/* Gender Input Radio Array UI */
+.gender-radio-group {
+    display: flex;
+    gap: 1rem;
+    margin-top: 0.25rem;
+}
+
+.gender-option {
+    flex: 1;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    border: 1px solid #cbd5e1;
+    padding: 0.5rem;
+    border-radius: 0.5rem;
+    cursor: pointer;
+    background-color: #ffffff;
+    font-size: 0.9rem;
+    font-weight: 600;
+    transition: all 0.15s ease;
+}
+
+.gender-option input[type="radio"] {
+    accent-color: #1e3a8a;
+    width: 1rem;
+    height: 1rem;
+}
+
+.gender-option:has(input:checked) {
+    border-color: #1e3a8a;
+    background-color: #eff6ff;
+    color: #1e3a8a;
+}
+
+/* Button & Form Control Foundations */
+.form-group { margin-bottom: 1.25rem; }
+.input-label { display: block; font-size: 0.875rem; font-weight: 600; color: #334155; margin-bottom: 0.375rem; }
+.form-input { width: 100%; padding: 0.625rem 1rem; border: 1px solid #cbd5e1; border-radius: 0.5rem; font-size: 0.95rem; outline: none; }
+.form-input:focus { border-color: #1e3a8a; }
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    border-radius: 0.5rem;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.15s;
+    padding: 0.5rem 1.25rem;
+}
+
+.btn-primary { background-color: #1e3a8a; color: #ffffff; }
+.btn-primary:hover { background-color: #1d4ed8; }
+.btn-danger { background-color: #dc2626; color: #ffffff; }
+.btn-danger:hover { background-color: #b91c1c; }
+.btn-full { width: 100%; padding: 0.875rem; }
+.btn-large { padding: 1rem 2.5rem; font-size: 1.125rem; border-radius: 0.75rem; box-shadow: 0 10px 15px -3px rgba(220, 38, 38, 0.3); }
+
+.error-banner { background-color: #fef2f2; color: #dc2626; padding: 0.75rem; border-radius: 0.5rem; font-size: 0.875rem; margin-bottom: 1rem; border: 1px solid #fee2e2; text-align: center; }
+
+/* Main Screen Workspace Layout Headers */
+.main-workspace { display: flex; flex-direction: column; min-height: 100vh; }
+.app-header {
+    background-color: #1e3a8a;
+    color: #ffffff;
+    padding: 1rem 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.header-branding h2 { font-size: 1.125rem; font-weight: 700; }
+.header-branding p { font-size: 0.75rem; color: #bfdbfe; margin-top: 0.125rem; }
+.header-controls { display: flex; align-items: center; gap: 1rem; }
+.timer-box { background-color: #ffffff; border: 2px solid #dc2626; border-radius: 0.5rem; padding: 0.25rem 0.75rem; text-align: center; }
+.timer-label { display: block; font-size: 0.6rem; text-transform: uppercase; font-weight: 700; color: #dc2626; }
+#timer-clock { font-family: monospace; font-size: 1.25rem; font-weight: 700; color: #1e293b; }
+
+.flagged-alert-strip { background-color: #fffbeb; border-bottom: 2px solid #f59e0b; padding: 0.875rem 1.5rem; position: sticky; top: 4.65rem; z-index: 40; box-shadow: 0 2px 4px rgba(0,0,0,0.05); }
+.alert-content-wrapper { max-width: 52rem; margin: 0 auto; font-size: 0.9rem; color: #b45309; }
+#flagged-indices-list { font-weight: 700; color: #dc2626; text-decoration: underline; }
+
+/* Questions Containers Grid Elements */
+.content-container { flex: 1; max-width: 52rem; width: 100%; margin: 0 auto; padding: 2rem 1rem; }
+.cards-stack { display: flex; flex-direction: column; gap: 1.5rem; }
+.quiz-card { background-color: #ffffff; padding: 1.5rem; border-radius: 0.75rem; border: 1px solid #e2e8f0; position: relative; }
+
+.card-meta-row { display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem; }
+.card-index { background-color: #f1f5f9; color: #1e3a8a; font-size: 0.75rem; font-weight: 700; padding: 0.25rem 0.5rem; border-radius: 0.25rem; }
+
+.flag-trigger-btn { font-size: 0.8rem; font-weight: 600; color: #64748b; background: none; border: 1px solid #cbd5e1; padding: 0.25rem 0.625rem; border-radius: 0.375rem; cursor: pointer; display: inline-flex; align-items: center; gap: 0.25rem; transition: all 0.15s ease; }
+.flag-trigger-btn:hover { background-color: #f8fafc; color: #dc2626; border-color: #fca5a5; }
+
+.quiz-card.card-flagged-active { border-left: 5px solid #dc2626; background-color: #fffefb; }
+.quiz-card.card-flagged-active .flag-trigger-btn { background-color: #fef2f2; color: #dc2626; border-color: #dc2626; }
+
+.quiz-card h3 { font-size: 1rem; font-weight: 600; color: #0f172a; margin-bottom: 1rem; line-height: 1.5; }
+
+/* Option Cards Rows Styling Modules */
+.choice-row { display: flex; align-items: flex-start; gap: 0.75rem; padding: 0.75rem 1rem; border: 1px solid #e2e8f0; background-color: #ffffff; border-radius: 0.5rem; cursor: pointer; transition: all 0.15s; margin-bottom: 0.5rem; }
+.choice-row:hover { background-color: #f8fafc; border-color: #cbd5e1; }
+.choice-row input[type="radio"] { margin-top: 0.2rem; width: 1rem; height: 1rem; accent-color: #1e3a8a; }
+.choice-text { font-size: 0.925rem; color: #334155; line-height: 1.4; }
+
+.feedback-box { margin-top: 1rem; padding-top: 0.75rem; border-top: 1px solid #e2e8f0; font-size: 0.875rem; font-weight: 600; display: flex; flex-direction: column; gap: 0.25rem; }
+.footer-action { margin-top: 2.5rem; margin-bottom: 5rem; text-align: center; }
+
+/* Score Overlay Popup Elements Layout */
+.modal-overlay { position: fixed; inset: 0; background-color: rgba(15, 23, 42, 0.75); backdrop-filter: blur(4px); z-index: 100; display: flex; align-items: center; justify-content: center; padding: 1rem; }
+.modal-card { background-color: #ffffff; border-radius: 1rem; padding: 2rem; max-width: 28rem; width: 100%; text-align: center; box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5); }
+.modal-icon { width: 3.5rem; height: 3.5rem; background-color: #f0fdf4; color: #16a34a; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 1rem auto; font-size: 1.75rem; font-weight: 700; }
+.modal-card h2 { font-size: 1.5rem; font-weight: 700; color: #0f172a; }
+.modal-meta { font-size: 0.875rem; color: #64748b; margin-top: 0.25rem; }
+
+.score-display-window { margin: 1.5rem 0; background-color: #f8fafc; border: 1px solid #e2e8f0; border-radius: 0.75rem; padding: 1.25rem; }
+.score-label { font-size: 0.65rem; text-transform: uppercase; font-weight: 700; color: #64748b; }
+.score-value { font-size: 3rem; font-weight: 800; color: #1e3a8a; margin: 0.25rem 0; }
+.score-denominator { font-size: 1.25rem; color: #94a3b8; font-weight: 400; }
+
+.commentary-primary { font-size: 0.875rem; font-weight: 500; color: #475569; margin-top: 0.5rem; }
+.commentary-amharic { font-size: 1.125rem; font-weight: 700; color: #dc2626; margin-top: 0.75rem; border-top: 1px dashed #cbd5e1; padding-top: 0.5rem; }
+
+.attribution-tag { margin-top: 2rem; padding-top: 1rem; border-top: 1px solid #f1f5f9; font-size: 0.7rem; color: #94a3b8; letter-spacing: 0.05em; text-align: center; }
+.attribution-tag span { font-weight: 700; color: #475569; display: block; font-size: 0.85rem; margin-top: 0.125rem; }
+
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: #f1f5f9; }
+::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 4px; }

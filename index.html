@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ECE Exit Exam Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="login-screen" class="login-container">
+        <div class="login-card">
+            <div class="brand-header">
+                <div class="brand-badge">ECE</div>
+                <h1>Exit Exam Portal</h1>
+                <p>Electronics and Communication Engineering</p>
+            </div>
+
+            <div id="login-error" class="hidden-section error-banner">
+                Incorrect security credentials. Please try again.
+            </div>
+
+            <form id="login-form">
+                <div class="form-group">
+                    <label class="input-label">Candidate Full Name</label>
+                    <input type="text" id="candidate-name" required class="form-input" placeholder="Enter your name">
+                </div>
+                
+                <div class="form-group">
+                    <label class="input-label">Gender</label>
+                    <div class="gender-radio-group">
+                        <label class="gender-option">
+                            <input type="radio" name="candidate-gender" value="Male" checked>
+                            <span>Male</span>
+                        </label>
+                        <label class="gender-option">
+                            <input type="radio" name="candidate-gender" value="Female">
+                            <span>Female</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label class="input-label">Portal Security Password</label>
+                    <input type="password" id="portal-password" required class="form-input" placeholder="••••••••">
+                </div>
+                <button type="submit" class="btn btn-primary btn-full">
+                    Authenticate & Initialize Test
+                </button>
+            </form>
+
+            <div class="attribution-tag">
+                SYSTEM DEVELOPED BY: <span>Yilak Yohannes</span>
+            </div>
+        </div>
+    </div>
+
+    <div id="quiz-screen" class="hidden-section main-workspace">
+        <header class="app-header">
+            <div class="header-branding">
+                <h2>ECE Exit Assessment Engine</h2>
+                <p>Candidate: <span id="display-student-name"></span></p>
+            </div>
+            
+            <div class="header-controls">
+                <div class="timer-box">
+                    <span class="timer-label">Time Remaining</span>
+                    <span id="timer-clock">03:00:00</span>
+                </div>
+                <button id="submit-btn" class="btn btn-danger">
+                    Submit Exam Sheet
+                </button>
+            </div>
+        </header>
+
+        <div id="review-reminder-banner" class="hidden-section flagged-alert-strip">
+            <div class="alert-content-wrapper">
+                <strong>⚠️ Flagged for Review Notice:</strong> You have active flags set on: <span id="flagged-indices-list"></span>. Click them again to clear the flag before submittal.
+            </div>
+        </div>
+
+        <main class="content-container">
+            <div id="questions-container" class="cards-stack">
+                </div>
+            
+            <div class="footer-action">
+                <button id="bottom-submit-btn" class="btn btn-danger btn-large">
+                    Finish and Submit Examination
+                </button>
+            </div>
+        </main>
+    </div>
+
+    <div id="result-modal" class="hidden-section modal-overlay">
+        <div class="modal-card">
+            <div class="modal-icon">✓</div>
+            <h2>Assessment Computed</h2>
+            <p class="modal-meta">Thank you, <span id="result-student-name"></span>. Your final exam results are calculated below:</p>
+            
+            <div class="score-display-window">
+                <span class="score-label">Final Aggregated Score</span>
+                <div class="score-value">
+                    <span id="calculated-score">0</span><span class="score-denominator"> / 100</span>
+                </div>
+                <p id="performance-commentary" class="commentary-primary"></p>
+                <p id="amharic-feedback-tray" class="commentary-amharic"></p>
+            </div>
+
+            <button id="close-modal-btn" class="btn btn-primary btn-full">
+                Review Answer Explanations Sheet
+            </button>
+        </div>
+    </div>
+
+    <script src="questions.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
